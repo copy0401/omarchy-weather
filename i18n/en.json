@@ -1,0 +1,13 @@
+{
+  "weather.unavailable": "Weather unavailable",
+  "weather.fetchFailed": "Failed to fetch weather",
+  "weather.fetching": "Fetching forecast…",
+  "weather.high": "HIGH",
+  "weather.low": "LOW",
+  "weather.precip": "RAIN",
+  "weather.todaySuffix": " (Today)",
+  "weather.tomorrowSuffix": " (Tomorrow)",
+  "weather.dayAfterSuffix": " (Day after)",
+  "weather.thirdDaySuffix": " (3rd day)",
+  "weather.updated": "Updated"
+}

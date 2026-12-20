@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "cc.weather",
+  "name": "Weather",
+  "version": "1.1.0",
+  "author": "cc",
+  "license": "MIT",
+  "description": "Weather pill with detail popup, based on omarchy.weather. Keeps the bar pill visible when the location is unknown or the network is down.",
+  "kinds": [
+    "bar-widget"
+  ],
+  "entryPoints": {
+    "barWidget": "BarWidget.qml"
+  },
+  "barWidget": {
+    "displayName": "Weather",
+    "description": "Weather pill with detail popup. Same UI as omarchy.weather, but never hides on location or network failure.",
+    "category": "Info",
+    "allowMultiple": false,
+    "settingsForm": "weatherSettings"
+  }
+}

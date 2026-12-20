@@ -1,0 +1,13 @@
+{
+  "weather.unavailable": "天氣不可用",
+  "weather.fetchFailed": "無法取得天氣",
+  "weather.fetching": "取得天氣預報中…",
+  "weather.high": "最高",
+  "weather.low": "最低",
+  "weather.precip": "降雨機率",
+  "weather.todaySuffix": " (今天)",
+  "weather.tomorrowSuffix": " (明天)",
+  "weather.dayAfterSuffix": " (後天)",
+  "weather.thirdDaySuffix": " (大後天)",
+  "weather.updated": "更新時間"
+}
