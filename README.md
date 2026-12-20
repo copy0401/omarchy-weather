@@ -1,38 +1,38 @@
 # cc.weather
 
-Omarchy 的天气栏位小工具 —— 在 bar 上显示温度 pill，点击可展开详细天气 popup。
+Omarchy 的天氣欄位小工具 —— 在 bar 上顯示目前溫度，點擊可展開詳細天氣面板。
 
 ![預覽](screenshots/overview.png)
 
 ## 功能
 
-- **永远可见的 bar pill**：显示目前气温（如 `☁13°C`）。与 Omarchy 内建的
-  `omarchy.weather` 不同，这个 pill 绝不会消失 —— 当位置无法解析或网路断线时，
-  会变成警示色并显示 tooltip，而不是空掉。
-- **三种天气符号**：bar 上温度左侧显示 ☼（晴天）/ ☁（阴天）/ ☂（雨天），
-  依据 popup 使用的同一套天气代码判断。
-- **详细 popup**（点击打开）：
-  - 大天气图示 + 温度、地点，以及体感 / 风速 / 湿度统计列。
-  - 左上角「更新时间」，显示这笔天气资料何时抓取。
-  - 4 天预报（今天 / 明天 / 后天 / 大后天），每天含高低温、降雨机率（💧 %）
-    与降雨量（mm）。
+- **永遠顯示的 bar pill**：顯示目前氣溫（例如 `☁13°C`）。與 Omarchy 內建的
+  `omarchy.weather` 不同，這個 pill 絕不會消失 —— 當位置無法解析或網路斷線時，
+  會變成警示色並顯示 tooltip，而不是讓欄位空白。
+- **三種天氣符號**：在溫度的左側顯示 ☼（晴天）/ ☁（陰天）/ ☂（雨天），
+  與面板使用同一套天氣代碼判斷。
+- **詳細面板**（點擊開啟）：
+  - 大型天氣圖示 + 溫度、地點，以及體感 / 風速 / 濕度統計。
+  - 左上角顯示「更新時間」，標明這筆天氣資料是幾點抓取的。
+  - 4 天預報（今天 / 明天 / 後天 / 大後天），每天含最高/最低溫、
+    降雨機率（💧 %）與降雨量（mm）。
 
-## 互动
+## 互動方式
 
-| 按键  | 动作                       |
-|-------|----------------------------|
-| 左键  | 开关详细天气 popup         |
-| 中键  | 立即重新抓取天气           |
-| 右键  | 发送天气状态通知           |
+| 按鍵 | 動作                       |
+|------|----------------------------|
+| 左鍵 | 開啟或關閉天氣面板         |
+| 中鍵 | 立即重新抓取天氣           |
+| 右鍵 | 發送天氣狀態通知           |
 
-## 安装
+## 安裝
 
 ```sh
-# 将插件加入并启用
+# 加入並啟用這個外掛
 omarchy plugin add https://github.com/copy0401/omarchy-weather.git --enable
 ```
 
-> 若已开启内建的 `omarchy.weather`，请先停用它，避免 bar 上出现两个天气：
+> 若已啟用內建的 `omarchy.weather`，請先停用它，避免 bar 上同時出現兩個天氣：
 > `omarchy plugin disable omarchy.weather`
 
 ## 移除
@@ -41,12 +41,12 @@ omarchy plugin add https://github.com/copy0401/omarchy-weather.git --enable
 omarchy plugin remove cc.weather --yes
 ```
 
-## 天气资料来源
+## 天氣資料來源
 
-- **Open-Meteo**（`api.open-meteo.com`）：提供当前天气与每日预报
-  （含降雨量、降雨机率），当位置座标已知时使用。
-- **wttr.in**（`wttr.in`）：作为回退来源，并用于位置查询。
-- **Open-Meteo 地理编码**（`geocoding-api.open-meteo.com`）：搜索城市名称。
-- **geo.omarchy.org**：Omarchy 自己的网路 IP 定位服务。
+- **Open-Meteo**（`api.open-meteo.com`）：提供目前天氣與每日預報
+  （含降雨量、降雨機率），在已知座標時使用。
+- **wttr.in**（`wttr.in`）：做為備援來源，並用於位置查詢。
+- **Open-Meteo 地理編碼**（`geocoding-api.open-meteo.com`）：搜尋城市名稱。
+- **geo.omarchy.org**：Omarchy 自己的網路 IP 定位服務。
 
-设定位置与座标存放在插件的 `weather.json` 状态档案中（不会被 git 追踪）。
+設定位置與座標存放在外掛的 `weather.json` 狀態檔案中（不會被 git 追蹤）。
